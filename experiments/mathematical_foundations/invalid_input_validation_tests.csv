@@ -1,9 +1,0 @@
-test_case,expected_exception,passed
-Dot product dimension mismatch,ValueError,True
-Dot product non-vector input,ValueError,True
-Matrix multiplication mismatch,ValueError,True
-Matrix multiplication non-matrix input,ValueError,True
-Zero vector cosine similarity,ValueError,True
-Perceptron invalid feature count,ValueError,True
-Perceptron invalid target length,ValueError,True
-Perceptron nonbinary targets,ValueError,True

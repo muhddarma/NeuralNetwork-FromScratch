@@ -1,6 +1,0 @@
-gate,epochs_executed,parameter_updates,final_weight_1,final_weight_2,final_bias,training_accuracy_percent,converged
-AND,3,8,0.2,0.1,-0.20000000000000004,100.0,True
-OR,3,5,0.1,0.1,-0.1,100.0,True
-NAND,5,10,-0.2,-0.1,0.2,100.0,True
-NOR,3,4,-0.1,-0.1,0.0,100.0,True
-XOR,50,198,-0.1,0.0,0.0,50.0,False
