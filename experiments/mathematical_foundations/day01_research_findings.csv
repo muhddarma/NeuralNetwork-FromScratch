@@ -1,0 +1,8 @@
+finding,evidence,supported
+Manual dot products agreed with NumPy.,100 randomized numerical comparisons,True
+Manual matrix multiplication agreed with NumPy.,100 randomized numerical comparisons,True
+Single neurons can represent linearly separable Boolean functions.,"AND, OR, NAND, NOR and NOT experiments",True
+Perceptron learning solved all four tested linearly separable two-input gates.,Recorded training results,True
+No single affine decision boundary can solve XOR.,Mathematical contradiction and finite grid search,True
+A manually constructed multilayer network solved XOR.,Four correctly classified truth-table inputs,True
+Exported perceptron parameters preserved predictions.,Parameter restoration tests,True

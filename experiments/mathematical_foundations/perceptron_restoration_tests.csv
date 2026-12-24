@@ -1,0 +1,6 @@
+gate,weights_preserved,bias_preserved,predictions_preserved
+AND,True,True,True
+OR,True,True,True
+NAND,True,True,True
+NOR,True,True,True
+XOR,True,True,True

@@ -1,0 +1,57 @@
+{
+  "AND": {
+    "weights": [
+      0.2,
+      0.1
+    ],
+    "bias": -0.20000000000000004,
+    "n_features": 2,
+    "learning_rate": 0.1,
+    "epochs_executed": 3,
+    "converged": true
+  },
+  "OR": {
+    "weights": [
+      0.1,
+      0.1
+    ],
+    "bias": -0.1,
+    "n_features": 2,
+    "learning_rate": 0.1,
+    "epochs_executed": 3,
+    "converged": true
+  },
+  "NAND": {
+    "weights": [
+      -0.2,
+      -0.1
+    ],
+    "bias": 0.2,
+    "n_features": 2,
+    "learning_rate": 0.1,
+    "epochs_executed": 5,
+    "converged": true
+  },
+  "NOR": {
+    "weights": [
+      -0.1,
+      -0.1
+    ],
+    "bias": 0.0,
+    "n_features": 2,
+    "learning_rate": 0.1,
+    "epochs_executed": 3,
+    "converged": true
+  },
+  "XOR": {
+    "weights": [
+      -0.1,
+      0.0
+    ],
+    "bias": 0.0,
+    "n_features": 2,
+    "learning_rate": 0.1,
+    "epochs_executed": 50,
+    "converged": false
+  }
+}
