@@ -1,0 +1,5 @@
+row,column,manual_result,numpy_result,absolute_error
+0,0,58.0,58.0,0.0
+0,1,64.0,64.0,0.0
+1,0,139.0,139.0,0.0
+1,1,154.0,154.0,0.0

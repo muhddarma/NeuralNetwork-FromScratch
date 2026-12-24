@@ -1,0 +1,6 @@
+gate,weights_identical,bias_identical,history_identical,predictions_identical,passed
+AND,True,True,True,True,True
+OR,True,True,True,True,True
+NAND,True,True,True,True,True
+NOR,True,True,True,True,True
+XOR,True,True,True,True,True
