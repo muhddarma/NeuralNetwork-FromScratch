@@ -1,0 +1,31 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 2,
+  "research_topic": "Activation Functions and Forward Propagation",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "leaky_relu_alpha": 0.01,
+  "finite_difference_epsilon": 1e-05,
+  "derivative_tolerance": 1e-07,
+  "forward_tolerance": 1e-10,
+  "network_architecture": [
+    4,
+    8,
+    6,
+    3
+  ],
+  "initialization_width": 64,
+  "initialization_depth": 10,
+  "initialization_samples": 512,
+  "initialization_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "figure_dpi": 300,
+  "optimizer_updates": 0,
+  "gpu_required": false
+}

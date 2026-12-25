@@ -1,0 +1,11 @@
+limitation,implication
+Synthetic inputs,No real-world classification dataset is used.
+Untrained network,Output probabilities do not establish accuracy.
+Finite derivative checks,Numerical tests cover selected inputs only.
+Nondifferentiable points,ReLU and Leaky ReLU derivatives at zero use implementation conventions.
+Local derivative analysis,Full backpropagated gradients are not yet measured.
+Initialization experiment,"Results depend on the selected width, depth and input distribution."
+Limited random seeds,Five seeds do not establish universal initialization behaviour.
+No optimization,No gradient descent or optimizer updates are performed.
+No probability calibration,Softmax confidence is not validated against observed outcomes.
+Same-runtime reproducibility,Independent cross-platform reproduction has not been performed.

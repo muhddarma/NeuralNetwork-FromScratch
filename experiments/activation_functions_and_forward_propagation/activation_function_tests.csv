@@ -1,0 +1,9 @@
+test_case,passed
+Sigmoid at zero,True
+Tanh at zero,True
+ReLU known outputs,True
+Leaky ReLU known outputs,True
+Sigmoid symmetry,True
+Tanh odd symmetry,True
+Uniform Softmax,True
+Linear activation identity,True

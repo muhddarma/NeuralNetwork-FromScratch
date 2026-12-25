@@ -1,0 +1,11 @@
+finding,evidence,supported
+Activation functions satisfied the tested mathematical properties.,Activation function tests,True
+Stable activation implementations handled the tested extreme inputs.,28 extreme input observations,True
+Analytical elementwise derivatives agreed with numerical approximations.,800 finite-difference checks,True
+Softmax remained invariant to the tested common logit shifts.,Five shift conditions,True
+The analytical Softmax Jacobian agreed with numerical approximations.,50 randomized Jacobian checks,True
+Vectorized dense computations agreed with loop-based references.,100 randomized dense checks,True
+The multilayer network produced valid probability distributions.,32 synthetic input samples,True
+Zero initialization produced identical neuron activation vectors.,28 identical neuron pairs,True
+Model restoration preserved the original forward outputs.,Serialized parameter restoration,True
+Repeated forward propagation preserved model parameters.,20 repeated forward passes,True

@@ -1,0 +1,31 @@
+integrity_check,passed
+Activation function tests,True
+Finite activation response values,True
+Extreme input stability,True
+Analytical derivative tests,True
+800 numerical derivative checks,True
+Softmax probability normalization,True
+Softmax batch normalization,True
+Softmax shift invariance,True
+50 Softmax Jacobian checks,True
+Softmax Jacobian structural properties,True
+Temperature entropy behaviour,True
+20 initialization checks,True
+Manual dense computation,True
+100 randomized dense checks,True
+Network output shape,True
+Network parameter accounting,True
+Network probability normalization,True
+Batch forward consistency,True
+Independent forward verification,True
+800 deep propagation observations,True
+160 aggregated propagation conditions,True
+Zero initialization symmetry,True
+Initialization repeatability,True
+Model restoration,True
+Forward parameter integrity,True
+12 invalid input tests,True
+Four reusable source modules,True
+Research findings documented,True
+Research limitations documented,True
+All 12 figures available,True

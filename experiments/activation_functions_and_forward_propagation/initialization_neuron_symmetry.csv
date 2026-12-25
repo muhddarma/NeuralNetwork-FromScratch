@@ -1,0 +1,5 @@
+initialization,neurons,neuron_pairs,identical_activation_pairs,identical_pair_percent
+zero,8,28,28,100.0
+normal,8,28,0,0.0
+xavier,8,28,0,0.0
+he,8,28,0,0.0

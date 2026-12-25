@@ -1,0 +1,5 @@
+initialization,same_seed_identical,different_seed_identical,passed
+zero,True,True,True
+normal,True,False,True
+xavier,True,False,True
+he,True,False,True

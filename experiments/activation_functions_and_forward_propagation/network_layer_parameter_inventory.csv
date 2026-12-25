@@ -1,0 +1,4 @@
+layer,fan_in,fan_out,activation,initialization,input_shape,weight_shape,bias_shape,output_shape,weight_parameters,bias_parameters,total_parameters,activation_mean,activation_std
+1,4,8,relu,he,"(32, 4)","(4, 8)","(8,)","(32, 8)",32,8,40,0.3894466439257134,0.5760534909373801
+2,8,6,relu,he,"(32, 8)","(8, 6)","(6,)","(32, 6)",48,6,54,0.28838329553579406,0.5670796565670659
+3,6,3,softmax,xavier,"(32, 6)","(6, 3)","(3,)","(32, 3)",18,3,21,0.3333333333333333,0.09561721228862735

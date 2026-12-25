@@ -1,0 +1,5 @@
+test_case,passed
+Sigmoid derivative at zero,True
+Tanh derivative at zero,True
+ReLU derivative away from zero,True
+Leaky ReLU derivative away from zero,True

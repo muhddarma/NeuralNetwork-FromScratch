@@ -1,0 +1,4 @@
+layer,weights_identical,biases_identical,activation_identical
+1,True,True,True
+2,True,True,True
+3,True,True,True

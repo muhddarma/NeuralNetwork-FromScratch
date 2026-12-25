@@ -1,0 +1,13 @@
+test_case,expected_exception,passed
+Empty Softmax input,ValueError,True
+Scalar Softmax input,ValueError,True
+Nonfinite Softmax input,ValueError,True
+Invalid Jacobian dimensions,ValueError,True
+Invalid initialization method,ValueError,True
+Invalid layer dimension,ValueError,True
+Invalid activation name,ValueError,True
+Incorrect dense input dimensions,ValueError,True
+Incorrect feature count,ValueError,True
+Nonfinite network input,ValueError,True
+Incorrect network activation count,ValueError,True
+Incorrect initialization count,ValueError,True
