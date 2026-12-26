@@ -1,0 +1,8 @@
+tensor,actual_shape,expected_shape,passed
+Input,"(8, 4)","(8, 4)",True
+Weights,"(4, 6)","(4, 6)",True
+Biases,"(6,)","(6,)",True
+Output,"(8, 6)","(8, 6)",True
+Weight gradient,"(4, 6)","(4, 6)",True
+Bias gradient,"(6,)","(6,)",True
+Input gradient,"(8, 4)","(8, 4)",True

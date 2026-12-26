@@ -1,0 +1,5 @@
+experiment,verification_trials,passed_trials,gradient_elements_checked,maximum_absolute_error,maximum_relative_error
+Activation backward,180,180,3600,1.680389161151652e-10,9.507746918708965e-11
+Softmax Jacobian-vector,50,50,300,1.1102230246251565e-16,2.4079284053981544e-16
+Dense backward,300,300,2862,5.41904909834301e-10,1.1759928637172734e-10
+Randomized networks,40,40,1363,2.8392221906869963e-10,1.4494701147580136e-10

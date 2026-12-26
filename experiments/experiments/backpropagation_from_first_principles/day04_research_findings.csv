@@ -1,0 +1,16 @@
+finding,evidence,supported
+Scalar chain rule agreed with numerical differentiation.,Scalar computational graph,True
+Gradient contributions accumulated across graph paths.,Branching computational graph,True
+Six activation backward implementations passed verification.,180 randomized activation checks,True
+Efficient Softmax backward propagation agreed with explicit Jacobians.,50 Jacobian-vector checks,True
+"Dense weight, bias and input gradients agreed with numerical references.",300 dense gradient checks,True
+All principal network parameter gradients passed verification.,115 individual parameter gradients,True
+Network input gradients agreed with numerical references.,64 input gradient elements,True
+Fused and unfused Softmax cross-entropy gradients agreed.,Ordinary probability comparison,True
+Multilayer backpropagation supported classification and regression.,40 randomized network trials,True
+Zero initialization eliminated earliest-layer input gradients.,Controlled twenty-layer experiments,True
+Repeated scalar weights produced predictable gradient scaling.,210 controlled scaling observations,True
+Mean reduction preserved gradients under identical batch repetition.,Five repeated batch conditions,True
+Backpropagation preserved model parameters without optimizer updates.,Twenty forward-backward cycles,True
+Updated network restored historical Day 2 predictions.,32 historical synthetic samples,True
+Exported source modules executed outside the notebook runtime.,Fresh Python process,True

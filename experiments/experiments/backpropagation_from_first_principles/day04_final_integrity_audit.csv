@@ -1,0 +1,34 @@
+integrity_check,passed
+Six historical source modules verified,True
+Scalar chain rule verified,True
+Gradient accumulation verified,True
+180 activation backward checks,True
+50 Softmax Jacobian-vector checks,True
+Manual dense weight gradients,True
+Manual dense bias gradients,True
+Manual dense input gradients,True
+300 randomized dense gradient checks,True
+Dense gradient shapes,True
+Principal network parameter accounting,True
+Network gradient inventory,True
+115 end-to-end parameter gradients,True
+64 network input gradients,True
+Fused and unfused gradient equivalence,True
+40 randomized network trials,True
+570 aggregate verification trials,True
+1600 gradient flow observations,True
+320 aggregated gradient observations,True
+80 gradient behaviour conditions,True
+Zero initialization gradient behaviour,True
+210 controlled scaling observations,True
+Batch gradient reduction,True
+Parameter integrity,True
+Backpropagation repeatability,True
+Ten invalid input tests,True
+Historical model compatibility,True
+Model restoration,True
+Seven source modules verified,True
+Standalone source execution,True
+Research findings supported,True
+Research limitations documented,True
+All 15 research figures available,True

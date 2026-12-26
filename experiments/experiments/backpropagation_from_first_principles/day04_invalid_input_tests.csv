@@ -1,0 +1,11 @@
+test_case,expected_exception,passed
+Backward before forward,RuntimeError,True
+Incorrect upstream shape,ValueError,True
+Nonfinite upstream gradient,ValueError,True
+Unknown backward activation,ValueError,True
+Activation shape mismatch,ValueError,True
+Nonfinite activation input,ValueError,True
+Empty input batch,ValueError,True
+Invalid architecture,ValueError,True
+Gradients before backward,RuntimeError,True
+Invalid parameter vector,ValueError,True

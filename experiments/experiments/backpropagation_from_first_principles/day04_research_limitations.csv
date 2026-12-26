@@ -1,0 +1,13 @@
+limitation,implication
+Synthetic inputs,No real-world classification dataset is used.
+Finite numerical verification,Gradient checks do not establish correctness for every possible input.
+Nondifferentiable activations,ReLU and Leaky ReLU checks avoid activation boundaries.
+Controlled network dimensions,"Gradient flow results depend on width, depth and input distribution."
+Limited random seeds,Five seeds do not establish universal gradient behaviour.
+Operational gradient thresholds,Vanishing and exploding thresholds are experiment-specific.
+Scalar linear demonstration,Repeated scalar multiplication simplifies nonlinear network behaviour.
+Logarithmic plotting floor,Exact zero gradients require a visualization convention.
+No optimizer updates,The network remains untrained.
+No generalization evaluation,Classification accuracy on unseen data is not established.
+Same-environment source verification,Cross-platform execution has not been independently verified.
+Historical archive identity,"Hashes verify consistency with recorded backups, not independent authorship."

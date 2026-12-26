@@ -1,0 +1,25 @@
+{
+  "width": 32,
+  "depth": 20,
+  "batch_size": 64,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "activations": [
+    "sigmoid",
+    "tanh",
+    "relu",
+    "leaky_relu"
+  ],
+  "initializations": [
+    "zero",
+    "normal",
+    "xavier",
+    "he"
+  ],
+  "experimental_conditions": 80
+}

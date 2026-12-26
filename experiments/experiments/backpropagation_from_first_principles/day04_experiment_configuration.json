@@ -1,0 +1,32 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 4,
+  "research_topic": "Backpropagation from First Principles",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "finite_difference_epsilon": 1e-05,
+  "gradient_absolute_tolerance": 1e-07,
+  "gradient_relative_tolerance": 1e-05,
+  "network_architecture": [
+    4,
+    8,
+    6,
+    3
+  ],
+  "randomized_dense_trials": 100,
+  "randomized_network_trials": 40,
+  "gradient_flow_depth": 20,
+  "gradient_flow_width": 32,
+  "gradient_flow_batch_size": 64,
+  "gradient_flow_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "figure_dpi": 300,
+  "optimizer_updates": 0,
+  "gpu_required": false
+}
