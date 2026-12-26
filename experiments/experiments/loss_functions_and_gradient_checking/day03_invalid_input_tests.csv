@@ -1,0 +1,17 @@
+test_case,expected_exception,passed
+MSE mismatched shapes,ValueError,True
+Empty regression inputs,ValueError,True
+Nonfinite predictions,ValueError,True
+Invalid binary probability,ValueError,True
+Invalid binary target,ValueError,True
+Invalid binary logit target,ValueError,True
+Invalid one-hot label,ValueError,True
+Negative class label,ValueError,True
+Noninteger class label,ValueError,True
+Invalid class count,ValueError,True
+Invalid categorical dimensions,ValueError,True
+Unnormalized probabilities,ValueError,True
+Unnormalized targets,ValueError,True
+Nonfinite categorical logits,ValueError,True
+Invalid finite-difference epsilon,ValueError,True
+Mismatched gradient shapes,ValueError,True

@@ -1,0 +1,12 @@
+limitation,implication
+Synthetic data,No external classification dataset is used.
+Finite numerical tests,Gradient verification covers selected inputs.
+MAE nondifferentiability,Zero error requires a subgradient convention.
+Probability clipping,Clipping introduces flat regions and boundary conventions.
+Categorical probability constraints,Independent probability perturbations may violate normalization.
+Finite-difference precision,Very small step sizes may introduce cancellation errors.
+Extreme input scope,Tested finite logits do not establish stability for every possible input.
+No multilayer backpropagation,Complete parameter gradients are not yet investigated.
+No optimization,No gradient descent or optimizer updates are performed.
+No real-world accuracy,Loss behaviour does not establish classification performance.
+Same-runtime verification,Independent cross-platform replication is not performed.

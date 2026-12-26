@@ -1,0 +1,6 @@
+loss_function,numerical_gradients_identical,verification_results_identical,passed
+MSE,True,True,True
+MAE,True,True,True
+BCE probabilities,True,True,True
+BCE logits,True,True,True
+CCE logits,True,True,True

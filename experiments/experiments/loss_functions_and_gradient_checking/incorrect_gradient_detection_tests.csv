@@ -1,0 +1,7 @@
+gradient_case,expected_pass,actual_pass,maximum_absolute_error,relative_l2_error,test_passed
+Correct gradient,True,True,1.1241979569476257e-11,1.58986358313509e-11,True
+Reversed sign,False,False,0.7732619909197107,1.0,True
+Missing factor of two,False,False,0.19331549773562687,0.33333333333758774,True
+Missing mean reduction,False,False,4.252940950009016,0.8461538461524868,True
+Zero gradient,False,False,0.3866309954636548,1.0,True
+Constant perturbation,False,False,0.010000000011241982,0.026746844878717094,True

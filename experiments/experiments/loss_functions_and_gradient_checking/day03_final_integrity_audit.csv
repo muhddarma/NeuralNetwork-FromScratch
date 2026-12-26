@@ -1,0 +1,35 @@
+integrity_check,passed
+Manual MSE verified,True
+Manual MAE verified,True
+Regression response values finite,True
+Outlier sensitivity investigated,True
+Binary loss verified,True
+Binary confidence behaviour,True
+Binary formulation equivalence,True
+Extreme binary stability,True
+One-hot encoding verified,True
+Categorical loss verified,True
+Categorical formulation equivalence,True
+Softmax cross-entropy gradient,True
+Extreme categorical stability,True
+Categorical shift invariance,True
+Numerical gradient reference verified,True
+Gradient checking preserves parameters,True
+Five known loss gradient checks,True
+50 categorical directional checks,True
+250 randomized gradient checks,True
+Gradient summary accounting,True
+Finite-difference step sizes investigated,True
+Differentiation methods compared,True
+Incorrect gradients detected,True
+Multiclass confidence behaviour,True
+Mean reduction invariance,True
+Classification loss ordering,True
+Probability clipping limitation observed,True
+16 invalid input tests,True
+Gradient repeatability,True
+Two reusable source modules,True
+Source restoration,True
+Research findings documented,True
+Research limitations documented,True
+All 14 research figures available,True

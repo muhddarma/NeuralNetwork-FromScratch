@@ -1,0 +1,3 @@
+filename,syntax_valid,lines_of_code,file_size_bytes,sha256
+losses.py,True,494,7735,ebf572f9c73527df828255f4ecc37ac46bfa0f14b14ffa2182204700313b52c8
+gradient_check.py,True,183,3251,d0c5a152296e59ea5c2a7fbfd0a7e0b2fba9c67d9b1eaafbd4cd328583ed8a88

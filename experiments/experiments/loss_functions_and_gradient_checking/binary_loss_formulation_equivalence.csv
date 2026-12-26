@@ -1,0 +1,2 @@
+probability_based_loss,logits_based_loss,absolute_difference,passed
+0.5920867799248254,0.5920867799248255,1.1102230246251565e-16,True

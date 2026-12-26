@@ -1,0 +1,25 @@
+method,epsilon,maximum_absolute_error
+Forward difference,1e-12,0.00035193595897919927
+Central difference,1e-12,0.00012989135405416796
+Forward difference,1e-11,3.598551620537932e-05
+Central difference,1e-11,1.3781055712876189e-05
+Forward difference,1e-10,3.3259292469001167e-06
+Central difference,1e-10,1.316139412163575e-06
+Forward difference,1e-09,2.997579004061085e-07
+Central difference,1e-09,1.6653351846140918e-07
+Forward difference,1e-08,3.038098764750197e-08
+Central difference,1e-08,1.1102165478615866e-08
+Forward difference,1e-07,4.339697462496517e-09
+Central difference,1e-07,1.738277969481894e-09
+Forward difference,1e-06,2.498984572052443e-08
+Central difference,1e-06,1.1389122284155562e-10
+Forward difference,1e-05,2.4997775147084234e-07
+Central difference,1e-05,1.3997678016686166e-11
+Forward difference,0.0001,2.4999979216372425e-06
+Central difference,0.0001,3.266090176090586e-11
+Forward difference,0.001,2.4999999561250985e-05
+Central difference,0.001,3.207565685281466e-09
+Forward difference,0.01,0.0002499992815563623
+Central difference,0.01,3.2074333003451194e-07
+Forward difference,0.1,0.0024991784423833707
+Central difference,0.1,3.2058355938030525e-05

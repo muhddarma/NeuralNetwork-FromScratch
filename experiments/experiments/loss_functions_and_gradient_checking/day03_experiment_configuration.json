@@ -1,0 +1,17 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 3,
+  "research_topic": "Loss Functions and Numerical Gradient Checking",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "probability_epsilon": 1e-12,
+  "finite_difference_epsilon": 1e-05,
+  "gradient_absolute_tolerance": 1e-07,
+  "gradient_relative_tolerance": 1e-05,
+  "randomized_trials_per_loss": 50,
+  "figure_dpi": 300,
+  "optimizer_updates": 0,
+  "gpu_required": false,
+  "external_dataset_required": false
+}

@@ -1,0 +1,13 @@
+finding,evidence,supported
+MSE agreed with its manual calculation.,Controlled regression example,True
+MAE agreed with its manual calculation.,Controlled regression example,True
+MSE was more sensitive to large outliers in the controlled experiment.,Outlier sensitivity analysis,True
+Probability and logits formulations agreed for the tested ordinary binary inputs.,Binary formulation equivalence,True
+Stable binary cross-entropy handled the tested extreme logits.,14 extreme logit observations,True
+Stable categorical cross-entropy handled the tested extreme logits.,18 extreme logit observations,True
+Categorical probability gradients agreed with valid directional differences.,50 directional gradient checks,True
+Analytical loss gradients agreed with randomized numerical references.,250 randomized gradient trials,True
+The gradient checker detected the tested incorrect derivatives.,Five incorrect gradient conditions,True
+Probability clipping altered loss values for extreme incorrect predictions.,Probability clipping analysis,True
+Repeated identical samples preserved mean loss values.,Batch reduction experiment,True
+Restored source modules preserved the tested numerical behaviour.,Source restoration tests,True

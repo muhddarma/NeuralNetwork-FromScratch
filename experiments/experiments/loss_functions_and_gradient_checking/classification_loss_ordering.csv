@@ -1,0 +1,6 @@
+condition,true_class_probability,predicted_class,cross_entropy,correct_prediction
+Confident correct,0.99,0,0.01005033585350145,True
+Moderately correct,0.7,0,0.35667494393873245,True
+Uniform,0.3333333333333333,0,1.0986122886681098,True
+Incorrect,0.1,1,2.3025850929940455,False
+Confident incorrect,0.001,1,6.907755278982137,False
