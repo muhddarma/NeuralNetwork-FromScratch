@@ -1,0 +1,7 @@
+epoch,validation_loss,improved,stop,best_loss,best_epoch,bad_epochs
+1,0.9,True,False,0.9,1,0
+2,0.7,True,False,0.7,2,0
+3,0.65,True,False,0.65,3,0
+4,0.66,False,False,0.65,3,1
+5,0.67,False,False,0.65,3,2
+6,0.68,False,True,0.65,3,3

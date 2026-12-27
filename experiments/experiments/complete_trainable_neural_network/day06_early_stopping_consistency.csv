@@ -1,0 +1,2 @@
+best_epoch,recorded_best_loss,history_best_loss,restored_checkpoint_epoch,passed
+56,0.009026924973158091,0.009026924973158091,56,True

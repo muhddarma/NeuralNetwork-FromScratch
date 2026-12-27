@@ -1,0 +1,7 @@
+split,target,samples
+test,0,75
+test,1,75
+train,0,300
+train,1,300
+validation,0,75
+validation,1,75

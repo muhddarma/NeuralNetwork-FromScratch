@@ -1,0 +1,12 @@
+finding,evidence,supported
+The complete network trained using mini-batch updates.,1444 optimizer updates,True
+Training and validation losses remained finite.,Complete training history,True
+Early stopping tracked the best validation checkpoint.,Early stopping history,True
+The best checkpoint was restored successfully.,Checkpoint restoration,True
+The held-out test set was evaluated after checkpoint selection.,150 test samples,True
+Classification metrics were calculated.,"Accuracy, precision, recall and F1",True
+The model and optimizer checkpoint was restorable.,Checkpoint unit test,True
+Repeated short training runs were deterministic.,Five-epoch reproducibility experiment,True
+The three dataset splits were independent.,Sample ID overlap verification,True
+The reusable source modules executed independently.,Fresh Python process,True
+All eleven reusable source modules passed syntax checks.,Source inventory,True

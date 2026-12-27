@@ -1,0 +1,2 @@
+accuracy,precision,recall,f1,true_positive,true_negative,false_positive,false_negative,test_loss,test_samples
+1.0,1.0,1.0,1.0,75,75,0,0,0.0020024064469441744,150

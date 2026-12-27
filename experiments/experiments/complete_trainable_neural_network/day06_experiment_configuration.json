@@ -1,0 +1,36 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 6,
+  "research_topic": "Complete Trainable Multilayer Neural Network",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "architecture": [
+    2,
+    16,
+    8,
+    1
+  ],
+  "activations": [
+    "tanh",
+    "tanh",
+    "sigmoid"
+  ],
+  "initializations": [
+    "xavier",
+    "xavier",
+    "xavier"
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.003,
+  "batch_size": 32,
+  "maximum_epochs": 150,
+  "early_stopping_patience": 20,
+  "minimum_improvement": 1e-07,
+  "gradient_clip_norm": 5.0,
+  "train_samples": 600,
+  "validation_samples": 150,
+  "test_samples": 150,
+  "figure_dpi": 300,
+  "gpu_required": false
+}
