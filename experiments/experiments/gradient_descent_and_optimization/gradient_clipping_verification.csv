@@ -1,0 +1,4 @@
+case,original_norm,clipped_norm,scale,was_clipped,passed
+Small gradient,0.37416573867739417,0.37416573867739417,1.0,False,True
+Large gradient,374.16573867739413,5.0,0.01336306209562122,True,True
+Zero gradient,0.0,0.0,1.0,False,True

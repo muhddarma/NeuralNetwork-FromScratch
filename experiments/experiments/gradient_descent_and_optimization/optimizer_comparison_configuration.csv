@@ -1,0 +1,7 @@
+optimizer,learning_rate,batch_size
+Batch GD,0.05,320
+SGD,0.01,1
+Mini-batch GD,0.01,16
+Momentum,0.01,16
+RMSProp,0.001,16
+Adam,0.003,16

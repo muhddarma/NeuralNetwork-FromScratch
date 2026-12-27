@@ -1,0 +1,7 @@
+optimizer,model_outputs_identical,optimizer_steps_identical,passed
+Batch GD,True,True,True
+SGD,True,True,True
+Mini-batch GD,True,True,True
+Momentum,True,True,True
+RMSProp,True,True,True
+Adam,True,True,True

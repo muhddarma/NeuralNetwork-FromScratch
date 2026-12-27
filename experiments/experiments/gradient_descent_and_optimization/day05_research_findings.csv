@@ -1,0 +1,12 @@
+finding,evidence,supported
+SGD matched the manually calculated update.,Two-element SGD update,True
+Momentum matched its velocity update equation.,Two consecutive updates,True
+RMSProp matched its squared-gradient update.,Manual first update,True
+Adam matched its bias-corrected first update.,Manual first update,True
+Optimizer states preserved continuation behaviour.,Four optimizer restoration tests,True
+All six optimization configurations completed training.,Six optimizer training histories,True
+Training and validation losses remained finite.,600 recorded epochs,True
+Optimizer update counts matched batch configurations.,Six update accounting checks,True
+Gradient clipping maintained the configured norm.,Gradient clipping verification,True
+Randomized optimizer updates remained finite.,200 randomized updates,True
+Model and optimizer checkpoints were restorable.,Six checkpoint restoration tests,True

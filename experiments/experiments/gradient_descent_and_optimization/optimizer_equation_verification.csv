@@ -1,0 +1,3 @@
+optimizer,first_update_correct,second_update_correct
+Momentum,True,True
+RMSProp,True,True

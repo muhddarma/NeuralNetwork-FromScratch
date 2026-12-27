@@ -1,0 +1,10 @@
+test_case,passed
+Zero learning rate,True
+Negative learning rate,True
+Invalid momentum coefficient,True
+Invalid RMSProp coefficient,True
+Invalid Adam beta,True
+Invalid Adam epsilon,True
+Mismatched parameter names,True
+Mismatched parameter shapes,True
+Nonfinite gradient,True

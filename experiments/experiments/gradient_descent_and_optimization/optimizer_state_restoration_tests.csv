@@ -1,0 +1,5 @@
+optimizer,steps_restored,continuation_identical
+SGD,3,True
+Momentum,3,True
+RMSProp,3,True
+Adam,3,True

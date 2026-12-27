@@ -1,0 +1,7 @@
+optimizer,parameters,predictions_identical,passed
+Batch GD,33,True,True
+SGD,33,True,True
+Mini-batch GD,33,True,True
+Momentum,33,True,True
+RMSProp,33,True,True
+Adam,33,True,True

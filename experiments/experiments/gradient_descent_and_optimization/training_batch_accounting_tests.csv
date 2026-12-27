@@ -1,0 +1,7 @@
+batch_size,expected_updates,actual_updates,passed
+1,320,320,True
+8,40,40,True
+16,20,20,True
+32,10,10,True
+64,5,5,True
+320,1,1,True

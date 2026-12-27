@@ -1,0 +1,25 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 5,
+  "research_topic": "Gradient Descent and Optimization Algorithms",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "learning_rate": 0.01,
+  "epochs": 100,
+  "batch_size": 16,
+  "hidden_dimensions": [
+    8
+  ],
+  "train_samples": 320,
+  "validation_samples": 80,
+  "gradient_clip_norm": 5.0,
+  "momentum": 0.9,
+  "rmsprop_decay": 0.9,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_epsilon": 1e-08,
+  "figure_dpi": 300,
+  "randomized_optimizer_trials": 50,
+  "gpu_required": false
+}

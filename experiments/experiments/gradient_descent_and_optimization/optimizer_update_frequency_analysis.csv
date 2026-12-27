@@ -1,0 +1,7 @@
+optimizer,batch_size,updates_per_epoch,expected_total_updates,actual_total_updates,passed
+Batch GD,320,1,100,100,True
+SGD,1,320,32000,32000,True
+Mini-batch GD,16,20,2000,2000,True
+Momentum,16,20,2000,2000,True
+RMSProp,16,20,2000,2000,True
+Adam,16,20,2000,2000,True

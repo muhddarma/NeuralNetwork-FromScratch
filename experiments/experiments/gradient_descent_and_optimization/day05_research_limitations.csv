@@ -1,0 +1,12 @@
+limitation,implication
+Synthetic classification data,Results do not establish real-world generalization.
+Single dataset generation,Optimizer comparisons depend on the selected random seed.
+Fixed training duration,Some optimizers may need more epochs.
+Different learning rates,Optimizer comparisons are not perfectly controlled for learning rate.
+No hyperparameter search,The selected optimizer settings are experimental configurations.
+Single model architecture,Results may change with network depth and width.
+Limited random seeds,The main optimizer comparison uses one initialization seed.
+CPU timing,Execution times depend on the runtime environment.
+No external benchmark,No MNIST or other real-world dataset is evaluated.
+No formal statistical inference,"Performance differences are descriptive, not statistical significance claims."
+Gradient clipping,Clipping changes gradient magnitudes and can affect convergence.
