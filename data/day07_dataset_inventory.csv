@@ -1,3 +1,0 @@
-split,samples,height,width,minimum_pixel,maximum_pixel
-Official training,60000,28,28,0,255
-Official test,10000,28,28,0,255
