@@ -1,0 +1,10 @@
+{
+  "dataset": "MNIST",
+  "source_url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+  "filename": "mnist.npz",
+  "size_bytes": 11490434,
+  "sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "archive_readable": true,
+  "split_sha256": "7a2bd74a3881b44f3d9501536dafab1fda7140f4622ee20a5c1c7c0c6b408709",
+  "recovered_from_research_day": 7
+}
