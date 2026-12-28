@@ -1,0 +1,5 @@
+parameter,elements,maximum_absolute_error,passed
+W0,20,1.7687316888892468e-10,True
+b0,5,2.0326423877392585e-10,True
+W1,15,1.8297975634684605e-10,True
+b1,3,1.8134341250863883e-10,True

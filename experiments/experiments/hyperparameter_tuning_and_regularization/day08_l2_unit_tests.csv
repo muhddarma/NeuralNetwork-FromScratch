@@ -1,0 +1,5 @@
+test,passed
+L2 penalty equation,True
+L2 analytical gradient,True
+L2 numerical gradient,True
+Zero regularization,True

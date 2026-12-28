@@ -1,0 +1,2 @@
+selected_epoch,restored_epoch,recorded_validation_loss,restored_validation_loss,passed
+5,5,0.10704311710779416,0.10704311710779416,True

@@ -1,0 +1,13 @@
+limitation,implication
+Limited hyperparameter search,Only twelve configurations were investigated.
+Single random seed,Results may vary across initializations.
+Reduced tuning dataset,Subset rankings may differ on the full dataset.
+Short tuning duration,Five epochs may not reveal eventual convergence.
+Different batch sizes,Trials have different optimizer update counts.
+Validation selection,Repeated validation use can introduce selection bias.
+Limited regularization coefficients,Optimal dropout and L2 strengths are unknown.
+Fixed MNIST benchmark,Results may not generalize to other image datasets.
+Day 7 implementation difference,Day 8 uses a separate regularization-capable network.
+Test benchmark reuse,Repeated test evaluation across research days limits its independence as a final unseen benchmark.
+No statistical significance testing,Performance comparisons are descriptive.
+CPU execution,Runtime measurements depend on hardware.

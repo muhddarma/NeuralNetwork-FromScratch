@@ -1,0 +1,40 @@
+integrity_check,passed
+Day 7 archive verified,True
+Thirteen historical modules recovered,True
+Dataset fingerprint preserved,True
+Split fingerprint preserved,True
+Full training sample count,True
+Validation sample count,True
+Test sample count,True
+Training validation separation,True
+Tuning subset verified,True
+Balanced tuning classes,True
+L2 unit tests passed,True
+Dropout unit tests passed,True
+Dropout rate experiment complete,True
+Regularized gradients verified,True
+Dropout modes verified,True
+Checkpoint unit tests passed,True
+Twelve tuning trials completed,True
+Sixty tuning epochs recorded,True
+Tuning losses finite,True
+Trial update accounting verified,True
+Validation-based selection verified,True
+Regularization comparison complete,True
+Final training completed,True
+Final training history verified,True
+Final optimizer accounting verified,True
+Final losses finite,True
+Best checkpoint restored,True
+Test metrics finite,True
+Confusion matrix verified,True
+Per-class metrics verified,True
+Test predictions verified,True
+Historical benchmark comparison complete,True
+Weight statistics available,True
+Model export verified,True
+Standalone execution verified,True
+Sixteen source modules verified,True
+Twelve research figures verified,True
+Research findings supported,True
+Research limitations documented,True

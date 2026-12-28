@@ -1,0 +1,4 @@
+test,passed
+Restored inference,True
+Dropout RNG and optimizer continuation,True
+Checkpoint metadata,True

@@ -1,0 +1,22 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 8,
+  "research_topic": "Hyperparameter Tuning and Regularization",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "dataset": "MNIST",
+  "tuning_samples": 10000,
+  "validation_samples": 5000,
+  "full_training_samples": 55000,
+  "test_samples": 10000,
+  "tuning_epochs": 5,
+  "final_maximum_epochs": 15,
+  "early_stopping_patience": 4,
+  "minimum_improvement": 1e-05,
+  "gradient_clip_norm": 5.0,
+  "optimizer": "Adam",
+  "selection_metric": "minimum_validation_loss",
+  "figure_dpi": 300,
+  "gpu_required": false
+}

@@ -1,0 +1,2 @@
+filename,selected_trial,parameters,verified_predictions,sha256,passed
+day08_selected_model_checkpoint.json,learning_rate_high,109386,256,788baa7578526af1a216fd7787a444a3d9a28f5f9909e8a7373189066708c5c9,True

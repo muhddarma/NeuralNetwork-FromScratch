@@ -1,0 +1,13 @@
+trial,expected_updates,actual_updates,passed
+baseline,395,395,True
+learning_rate_low,395,395,True
+learning_rate_high,395,395,True
+batch_size_64,785,785,True
+batch_size_256,200,200,True
+narrow_network,395,395,True
+shallow_network,395,395,True
+l2_small,395,395,True
+l2_medium,395,395,True
+dropout_20,395,395,True
+dropout_40,395,395,True
+combined_regularization,395,395,True

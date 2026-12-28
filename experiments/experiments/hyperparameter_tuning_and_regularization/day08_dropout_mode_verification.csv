@@ -1,0 +1,4 @@
+test,passed
+Training dropout is stochastic,True
+Inference is deterministic,True
+Output probabilities normalized,True

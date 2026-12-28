@@ -1,0 +1,18 @@
+{
+  "selected_trial": "learning_rate_high",
+  "settings": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.003,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "selection_metric": "minimum_validation_loss",
+  "selected_validation_loss": 0.19170939905063944,
+  "test_metrics_used_for_selection": false
+}

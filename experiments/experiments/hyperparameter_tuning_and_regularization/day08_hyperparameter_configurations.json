@@ -1,0 +1,145 @@
+{
+  "baseline": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "learning_rate_low": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.0003,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "learning_rate_high": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.003,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "batch_size_64": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "batch_size_256": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "narrow_network": {
+    "architecture": [
+      784,
+      64,
+      32,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "shallow_network": {
+    "architecture": [
+      784,
+      128,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0
+  },
+  "l2_small": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.0001
+  },
+  "l2_medium": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.0,
+    "l2_coefficient": 0.001
+  },
+  "dropout_20": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.2,
+    "l2_coefficient": 0.0
+  },
+  "dropout_40": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.4,
+    "l2_coefficient": 0.0
+  },
+  "combined_regularization": {
+    "architecture": [
+      784,
+      128,
+      64,
+      10
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "dropout_rate": 0.2,
+    "l2_coefficient": 0.0001
+  }
+}

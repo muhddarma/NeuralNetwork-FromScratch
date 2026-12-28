@@ -1,0 +1,5 @@
+test,passed
+Dropout proportion,True
+Expected activation preserved,True
+Dropout disabled during inference,True
+Backward mask consistency,True

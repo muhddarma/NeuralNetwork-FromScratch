@@ -1,0 +1,14 @@
+finding,supported
+Original MNIST dataset and splits preserved.,True
+L2 equations verified.,True
+Inverted dropout verified.,True
+Regularized network gradients verified.,True
+Twelve tuning configurations completed.,True
+Hyperparameters selected using validation loss.,True
+Generalization gaps measured.,True
+Selected model trained on full training split.,True
+Best checkpoint restored.,True
+Official MNIST benchmark evaluated.,True
+Day 7 and Day 8 benchmark comparison completed.,True
+Checkpoint continuation preserves dropout RNG.,True
+Exported model supports standalone inference.,True
