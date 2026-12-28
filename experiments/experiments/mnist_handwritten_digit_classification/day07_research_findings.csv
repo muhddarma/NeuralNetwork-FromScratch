@@ -1,0 +1,13 @@
+finding,evidence,supported
+The official MNIST dataset was acquired.,Dataset structure and fingerprint,True
+The dataset was normalized and flattened.,Preprocessing verification,True
+The network performed multiclass training.,Recorded optimizer updates,True
+The validation-selected checkpoint was restored.,Checkpoint restoration,True
+The official test dataset was evaluated.,10000 test predictions,True
+The trained model improved over its untrained baseline.,Baseline comparison,True
+Per-class classification metrics were calculated.,Ten digit classes,True
+Classification errors were investigated.,Misclassified digit analysis,True
+Prediction confidence was investigated.,Calibration analysis,True
+Controlled training was reproducible.,Repeated short training runs,True
+The exported model preserved inference behaviour.,Model export verification,True
+The reusable inference module executed independently.,Standalone Python process,True

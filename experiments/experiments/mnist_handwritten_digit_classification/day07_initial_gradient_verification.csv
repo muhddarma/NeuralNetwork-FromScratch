@@ -1,0 +1,7 @@
+parameter,elements,gradient_norm,finite
+layer_0.weights,100352,1.8381095995505363,True
+layer_0.biases,128,0.20925088855064608,True
+layer_1.weights,8192,0.654250230153974,True
+layer_1.biases,64,0.1630125362392013,True
+layer_2.weights,640,0.4679304207354223,True
+layer_2.biases,10,0.17061964465262583,True

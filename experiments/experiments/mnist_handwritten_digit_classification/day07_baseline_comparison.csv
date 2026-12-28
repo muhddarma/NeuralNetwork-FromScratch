@@ -1,0 +1,3 @@
+model,test_loss,test_accuracy
+Untrained,2.4518368029019517,0.0856
+Trained,0.07483663819514345,0.9792

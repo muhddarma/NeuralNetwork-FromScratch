@@ -1,0 +1,6 @@
+test_case,passed
+Incorrect image dimensions,True
+RGB image instead of grayscale,True
+Negative pixels,True
+Pixels above 255,True
+Nonfinite pixels,True

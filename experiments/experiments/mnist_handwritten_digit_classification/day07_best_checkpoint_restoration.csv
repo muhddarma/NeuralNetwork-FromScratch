@@ -1,0 +1,2 @@
+selected_epoch,restored_epoch,recorded_validation_loss,restored_validation_loss,restored_optimizer_steps,passed
+9,9,0.09464145743214777,0.09464145743214777,3870,True

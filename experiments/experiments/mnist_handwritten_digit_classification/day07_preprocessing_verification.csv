@@ -1,0 +1,4 @@
+split,samples,features,classes,minimum_pixel,maximum_pixel,passed
+train,55000,784,10,0.0,1.0,True
+validation,5000,784,10,0.0,1.0,True
+test,10000,784,10,0.0,1.0,True

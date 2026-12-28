@@ -1,0 +1,2 @@
+training_samples,epochs,parameters_identical,loss_history_identical,optimizer_steps,passed
+256,2,True,True,8,True

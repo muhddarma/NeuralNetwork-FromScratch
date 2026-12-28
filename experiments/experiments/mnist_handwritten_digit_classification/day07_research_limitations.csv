@@ -1,0 +1,14 @@
+limitation,implication
+Single principal random seed,The main training experiment is not a multi-seed benchmark.
+Single architecture,Alternative network widths and depths may improve results.
+Fully connected architecture,Spatial image structure is not explicitly modeled.
+No convolutional layers,CNN performance is not investigated.
+No exhaustive hyperparameter search,Optimizer and architecture settings may not be optimal.
+No data augmentation,Training does not include transformed digit images.
+Fixed MNIST benchmark,Results may not generalize to other handwriting datasets.
+Exact image overlap audit,Identical pixels are investigated but near-duplicate detection is not performed.
+CPU execution,Training time depends on the runtime hardware.
+Short reproducibility experiment,Full training is not independently repeated.
+Confidence calibration,High model confidence does not guarantee correct predictions.
+Inference input restrictions,The inference module expects MNIST-style 28 by 28 grayscale images.
+No external framework comparison,PyTorch comparison is reserved for Day 9.

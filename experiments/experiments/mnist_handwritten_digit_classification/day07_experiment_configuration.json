@@ -1,0 +1,40 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 7,
+  "research_topic": "MNIST Handwritten Digit Classification",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "dataset": "MNIST",
+  "architecture": [
+    784,
+    128,
+    64,
+    10
+  ],
+  "activations": [
+    "relu",
+    "relu",
+    "softmax"
+  ],
+  "initializations": [
+    "he",
+    "he",
+    "xavier"
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_epsilon": 1e-08,
+  "batch_size": 128,
+  "maximum_epochs": 15,
+  "early_stopping_patience": 4,
+  "minimum_improvement": 1e-05,
+  "gradient_clip_norm": 5.0,
+  "training_samples": 55000,
+  "validation_samples": 5000,
+  "test_samples": 10000,
+  "figure_dpi": 300,
+  "gpu_required": false
+}

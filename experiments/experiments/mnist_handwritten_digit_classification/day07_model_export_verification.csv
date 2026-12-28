@@ -1,0 +1,2 @@
+filename,parameters,selected_epoch,verified_predictions,sha256,passed
+day07_mnist_best_checkpoint.json,109386,9,256,70d5b9242dbd6ac3d7ade1c09af5c1c641cddea164e33cc170cc5982debc2138,True
