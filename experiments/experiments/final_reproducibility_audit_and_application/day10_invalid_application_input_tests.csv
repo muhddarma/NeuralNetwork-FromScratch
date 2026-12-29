@@ -1,0 +1,11 @@
+test_case,message,passed
+Empty upload,Empty image upload.,True
+Invalid image bytes,Invalid or unreadable image.,True
+Oversized upload,Image exceeds the 5 MB upload limit.,True
+Blank white image,No distinguishable digit detected.,True
+Blank black image,No distinguishable digit detected.,True
+Invalid image type,Expected a PIL image.,True
+Invalid MNIST dimensions,Expected a 28 by 28 MNIST image.,True
+Invalid MNIST pixel range,Invalid pixel range.,True
+Nonfinite MNIST pixels,Nonfinite image values.,True
+Invalid polarity,Invalid background polarity.,True

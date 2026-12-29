@@ -1,0 +1,6 @@
+test,passed
+Output dimensions,True
+Output pixel type,True
+Foreground preserved,True
+Background polarity consistency,True
+Original MNIST image preserved,True

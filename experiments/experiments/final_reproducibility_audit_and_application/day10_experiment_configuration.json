@@ -1,0 +1,34 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 10,
+  "research_topic": "Final Reproducibility Audit and Application",
+  "seed": 42,
+  "historical_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "historical_source_modules": 17,
+  "application_model_candidates": [
+    7,
+    8
+  ],
+  "selection_metric": "validation_cross_entropy",
+  "dataset": "MNIST",
+  "numeric_precision": "float64",
+  "absolute_tolerance": 1e-09,
+  "relative_tolerance": 1e-07,
+  "application_framework": "Streamlit",
+  "inference_framework": "NumPy",
+  "maximum_upload_bytes": 5242880,
+  "maximum_image_pixels": 16000000,
+  "figure_dpi": 300,
+  "gpu_required": false
+}

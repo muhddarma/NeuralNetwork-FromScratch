@@ -1,0 +1,10 @@
+research_day,archive,archive_sha256,archive_readable,manifest_available,completion_record_available,completion_hash_verified,archive_members,artifacts_verified,status,details
+1,neural_network_day01_exports.zip,7fcd418c18c5f53a2f4e46208d813c6d58e50d4714cbb33ab41d18461b231ee8,True,True,True,True,41,40,Verified,All manifest artifact hashes matched.
+2,neural_network_day02_exports.zip,af6b92bf52d79eeff4dcd2603f7a5c1892cbef06d99b82274b203d0b21a5488e,True,True,True,True,52,51,Verified,All manifest artifact hashes matched.
+3,neural_network_day03_exports.zip,4ab75245ea853f8c3ab5469d537c18aa5a87e1f7bd477a0faab536bb12afb09c,True,True,True,True,54,53,Verified,All manifest artifact hashes matched.
+4,neural_network_day04_exports.zip,6e8e36539dc98361403ca015936f23cf9709429903de8786bc83b876c6867bae,True,True,True,True,60,59,Verified,All manifest artifact hashes matched.
+5,neural_network_day05_exports.zip,e85276493cbed0cbc576e7cad42580af7ce45de0b20afe4469e0933d405b6317,True,True,True,True,57,56,Verified,All manifest artifact hashes matched.
+6,neural_network_day06_exports.zip,9a3685c1bacfd7739465868002cbbec1375e30d8b0b3d1ffa262921623bacdfb,True,True,True,True,42,41,Verified,All manifest artifact hashes matched.
+7,neural_network_day07_exports.zip,02f0766cd752fb3e1b9fa09a58f4d4a4c097b557a9416ab654f534fe9d641287,True,True,True,True,64,63,Verified,All manifest artifact hashes matched.
+8,neural_network_day08_exports.zip,5739c1c78b3a96c439d6a1077226b5ff5716351d30f4c54e92667575499a6602,True,True,True,True,67,66,Verified,All manifest artifact hashes matched.
+9,neural_network_day09_exports.zip,6ac505f8a33c91c4c81f1a8d318a156e082f9063ce985f196bf33a44df9ce07d,True,True,True,True,74,73,Verified,All manifest artifact hashes matched.

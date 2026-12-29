@@ -1,0 +1,3 @@
+research_day,architecture,parameters,validation_loss,validation_accuracy,checkpoint_epoch
+7,"[784, 128, 64, 10]",109386,0.09464145743214777,0.9752,9
+8,"[784, 128, 64, 10]",109386,0.10704311710779416,0.9716,5

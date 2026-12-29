@@ -1,0 +1,16 @@
+{
+  "selected_research_day": 7,
+  "model_type": "original",
+  "architecture": [
+    784,
+    128,
+    64,
+    10
+  ],
+  "parameter_count": 109386,
+  "selected_epoch": 9,
+  "validation_loss": 0.09464145743214777,
+  "validation_accuracy": 0.9752,
+  "selection_metric": "validation_cross_entropy",
+  "test_metrics_used_for_selection": false
+}

@@ -1,0 +1,16 @@
+finding,supported
+Essential historical archives verified.,True
+Historical source modules preserved.,True
+Original MNIST dataset preserved.,True
+Historical dataset splits preserved.,True
+Application model selected using validation loss.,True
+Historical benchmark metrics reproduced.,True
+Final model checkpoint restored.,True
+Image preprocessing verified.,True
+Invalid application inputs rejected.,True
+Individual predictions agree with batch inference.,True
+Uploaded-image inference is functional.,True
+Standalone inference execution verified.,True
+Streamlit application startup verified.,True
+Incorrect checkpoint fingerprints rejected.,True
+Application inference latency measured.,True

@@ -1,0 +1,16 @@
+limitation,implication
+Historical archive availability,Missing legacy manifests limit historical verification.
+Hash verification scope,"Matching hashes establish file identity, not universal scientific correctness."
+MNIST benchmark reuse,The official test set was evaluated during multiple research days.
+Validation selection,Repeated validation use may introduce selection bias.
+Single principal seed,The main experiments are not multi-seed benchmarks.
+Fully connected architecture,Spatial image structure is not explicitly modeled.
+External handwriting,Performance on uploaded photographs is not established by MNIST accuracy.
+Single-digit input,The application does not recognize complete handwritten numbers.
+Non-digit inputs,The classifier may assign a digit class to unrelated images.
+Confidence calibration,Softmax confidence is not a guarantee of correctness.
+Preprocessing limitations,Complex backgrounds and shadows may reduce recognition quality.
+CPU benchmarking,Latency measurements depend on runtime hardware.
+Application smoke test,Startup verification does not establish complete browser interaction coverage.
+Numerical verification,Agreement with PyTorch does not constitute a formal proof.
+Deployment,Local application execution does not establish public hosting availability.

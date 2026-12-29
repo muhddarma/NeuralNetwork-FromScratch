@@ -1,0 +1,2 @@
+accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,correct_predictions,incorrect_predictions,samples,test_loss
+0.9792,0.9792533787140212,0.978969933131933,0.9790685573606284,0.979204751103914,9792,208,10000,0.07483663819514345

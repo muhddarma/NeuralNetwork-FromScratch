@@ -1,0 +1,35 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "model_type": "original",
+  "selected_research_day": 7,
+  "model_filename": "day10_application_model.json",
+  "model_sha256": "70d5b9242dbd6ac3d7ade1c09af5c1c641cddea164e33cc170cc5982debc2138",
+  "architecture": [
+    784,
+    128,
+    64,
+    10
+  ],
+  "parameter_count": 109386,
+  "dataset_sha256": "731c5ac602752760c8e48fbffcf8c3b850d9dc2a2aedcf2cc48468fc17b673d1",
+  "split_sha256": "7a2bd74a3881b44f3d9501536dafab1fda7140f4622ee20a5c1c7c0c6b408709",
+  "input_shape": [
+    28,
+    28
+  ],
+  "output_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "maximum_upload_bytes": 5242880,
+  "benchmark_test_accuracy": 0.9792,
+  "benchmark_macro_f1": 0.9790685573606284
+}

@@ -1,0 +1,3 @@
+research_day,historical_accuracy,reproduced_accuracy,historical_test_loss,reproduced_test_loss,historical_macro_f1,reproduced_macro_f1,accuracy_match,loss_match,macro_f1_match,passed
+7,0.9792,0.9792,0.0748366381951434,0.07483663819514345,0.9790685573606284,0.9790685573606284,True,True,True,True
+8,0.9733,0.9733,0.0930073335593206,0.09300733355932066,0.9730403226501622,0.9730403226501622,True,True,True,True
