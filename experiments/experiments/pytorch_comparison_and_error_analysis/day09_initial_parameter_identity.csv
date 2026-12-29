@@ -1,0 +1,7 @@
+parameter,shape,elements,identical
+W0,"(784, 128)",100352,True
+b0,"(1, 128)",128,True
+W1,"(128, 64)",8192,True
+b1,"(1, 64)",64,True
+W2,"(64, 10)",640,True
+b2,"(1, 10)",10,True

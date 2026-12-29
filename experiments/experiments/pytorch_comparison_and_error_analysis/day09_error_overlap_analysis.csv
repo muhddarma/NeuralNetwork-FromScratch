@@ -1,0 +1,5 @@
+category,samples
+Both correct,9379
+NumPy only correct,0
+PyTorch only correct,0
+Both incorrect,621

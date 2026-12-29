@@ -1,0 +1,1 @@
+sample_id,actual_digit,numpy_prediction,pytorch_prediction,numpy_confidence,pytorch_confidence,numpy_correct,pytorch_correct,prediction_agreement,maximum_probability_difference

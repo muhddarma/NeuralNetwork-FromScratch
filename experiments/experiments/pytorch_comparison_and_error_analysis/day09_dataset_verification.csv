@@ -1,0 +1,4 @@
+split,samples,features,verified
+comparison_training,10000,784,True
+validation,5000,784,True
+official_test,10000,784,True

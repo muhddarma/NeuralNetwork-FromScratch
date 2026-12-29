@@ -1,0 +1,3 @@
+comparison,maximum_absolute_error,mean_absolute_error,passed
+Output logits,1.3322676295501878e-15,2.084627704289875e-16,True
+Softmax probabilities,2.220446049250313e-16,2.2776377138489233e-17,True

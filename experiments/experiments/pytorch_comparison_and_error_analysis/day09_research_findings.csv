@@ -1,0 +1,16 @@
+finding,supported
+Identical initial parameters were transferred.,True
+Forward propagation agrees with PyTorch.,True
+Cross-entropy loss agrees with PyTorch.,True
+Manual gradients agree with autograd.,True
+Randomized gradient comparisons passed.,True
+L2 regularization agrees with autograd.,True
+Fixed-mask dropout operations agree.,True
+Adam parameter updates agree.,True
+Gradient clipping agrees within tolerance.,True
+Controlled framework training completed.,True
+Official test predictions were compared.,True
+Classification error overlap was measured.,True
+Inference performance was benchmarked.,True
+Both trained checkpoints were restored.,True
+Standalone reference execution passed.,True

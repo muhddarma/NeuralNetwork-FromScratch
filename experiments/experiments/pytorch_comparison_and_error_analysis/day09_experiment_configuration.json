@@ -1,0 +1,32 @@
+{
+  "project": "NeuralNetwork-FromScratch",
+  "researcher": "Darma",
+  "research_day": 9,
+  "research_topic": "PyTorch Comparison and Error Analysis",
+  "seed": 42,
+  "numeric_precision": "float64",
+  "architecture": [
+    784,
+    128,
+    64,
+    10
+  ],
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "comparison_epochs": 5,
+  "training_samples": 10000,
+  "validation_samples": 5000,
+  "test_samples": 10000,
+  "dropout_rate": 0.0,
+  "l2_coefficient": 0.0,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.999,
+  "adam_epsilon": 1e-08,
+  "gradient_clip_norm": 5.0,
+  "absolute_tolerance": 1e-09,
+  "relative_tolerance": 1e-07,
+  "benchmark_repetitions": 30,
+  "cpu_threads": 2,
+  "figure_dpi": 300,
+  "gpu_required": false
+}

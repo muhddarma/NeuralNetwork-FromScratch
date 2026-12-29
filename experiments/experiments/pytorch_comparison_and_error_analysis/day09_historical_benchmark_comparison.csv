@@ -1,0 +1,5 @@
+research_day,model,test_accuracy,macro_f1,training_samples
+7,Original MNIST network,0.9792,0.9790685573606284,55000
+8,learning_rate_high,0.9733,0.9730403226501622,55000
+9,NumPy controlled comparison,0.9379,0.9370878261777242,10000
+9,PyTorch controlled comparison,0.9379,0.9370878261777242,10000

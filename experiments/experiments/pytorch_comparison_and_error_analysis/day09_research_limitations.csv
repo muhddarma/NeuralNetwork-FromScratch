@@ -1,0 +1,14 @@
+limitation,implication
+Single initialization seed,Training results are not a multi-seed benchmark.
+Reduced training subset,Day 9 uses 10000 training images rather than 55000.
+Short training duration,Five epochs do not establish eventual convergence.
+Single architecture,Results may differ for other network structures.
+Dropout disabled during paired training,Random dropout streams are not compared.
+Fixed-mask dropout verification,The experiment verifies the mathematical operation.
+CPU-only benchmark,Results do not establish GPU performance.
+Hardware-dependent timings,Latency depends on CPU and numerical libraries.
+Numerical tolerances,Agreement does not imply bitwise identity.
+Accumulated numerical differences,Small differences may grow during training.
+Repeated benchmark use,The MNIST test set has been evaluated on earlier days.
+No statistical significance testing,Framework comparisons are descriptive.
+Inference precision experiment,Float32 training stability was not investigated.

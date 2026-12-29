@@ -1,0 +1,6 @@
+epoch,training_loss_difference,validation_loss_difference,training_accuracy_difference,validation_accuracy_difference
+1,0.0,0.0,0.0,0.0
+2,0.0,0.0,0.0,0.0
+3,2.7755575615628914e-17,0.0,0.0,0.0
+4,2.7755575615628914e-17,0.0,0.0,0.0
+5,0.0,5.551115123125783e-17,0.0,0.0
